@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#100d18"><link rel="manifest" href="manifest.json">
+<title>Fatma - Serhat | Bizim Hikâyemiz</title><link rel="stylesheet" href="style.css">
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+</head>
+<body>
+<div class="bg"></div><main class="shell">
+<header><div class="brand">♡ <span>Fatma - Serhat</span></div><div class="sub">BİZİM HİKÂYEMİZ</div></header>
+<section id="login" class="panel login">
+<div class="heart">♥</div><h1>Hikâyemize hoş geldin</h1><p>Birlikte biriktirdiğimiz her şey burada.</p>
+<label>Ortak şifre</label><input id="password" type="password" placeholder="Şifrenizi girin">
+<button id="loginBtn">Hikâyemize gir ♥</button><small id="loginMsg"></small>
+</section>
+<section id="app" hidden>
+<div class="hero panel"><p class="eyebrow">25 MAYIS 2025’TEN BERİ</p><h1>Birlikte geçen zaman</h1><div class="counter" id="counter">—</div><p class="muted">Her gün, hikâyemizin yeni bir sayfası.</p></div>
+<div class="toolbar"><h2>Anılarımız</h2><button id="addBtn" class="smallbtn">＋ Anı ekle</button></div>
+<section id="editor" class="panel" hidden>
+<h3 id="editorTitle">Yeni anı</h3><input id="memoryTitle" placeholder="Anının başlığı">
+<input id="memoryDate" type="date"><textarea id="memoryText" placeholder="Bu güne dair ne hatırlamak istersiniz?"></textarea>
+<label class="filelabel">Fotoğraf veya video ekle <input id="mediaFile" type="file" accept="image/*,video/*"></label>
+<div class="actions"><button id="saveBtn">Kaydet</button><button id="cancelBtn" class="ghost">Vazgeç</button></div><small id="saveMsg"></small>
+</section>
+<div id="memories" class="memories"><div class="empty">Anılar yükleniyor…</div></div>
+</section>
+<footer>Uzaklık sadece kilometre. ♥</footer>
+</main><script src="config.js"></script><script src="app.js"></script>
+</body></html>
